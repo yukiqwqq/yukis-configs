@@ -2,53 +2,53 @@
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
   "logo": {
     "type": "auto",
-    "source": "/home/yuki/Documents/Text File.txt",
+    "source": "~/Downloads/astolfofile.txt",
     "padding": {
       "top": 1,
       "right": 2
     },
     "color": {
-      "1": "magenta",
-      "2": "magenta"
+      "1": "",
+      "2": ""
     }
   },
   "display": {
     "separator": " ",
     "color": {
-      "keys": "#FFFFFF",
-      "title": "#FFFFFF"
+      "keys": "",
+      "title": ""
     },
     "key": {
       "width": 12
     }
   },
   "modules": [
-    //"title",
-    //"separator",
+    "title",
+    "separator",
     "os",
-    //"host",
+    "host",
     "kernel",
     "uptime",
     "packages",
-    //"shell",
-    //"display",
-    //"de",
+    "shell",
+    "display",
+    "de",
     "wm",
-    //"theme",
-    //"icons",
-    //"font",
-    //"cursor",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
     "terminal",
-    //"terminalfont",
-    //"cpu",
-    //"gpu",
+    "terminalfont",
+    "cpu",
+    "gpu",
     "memory",
-    //"swap",
-    //"disk",
-    //"battery",
-    //"poweradapter",
-    //"locale",
-    //"break",
-    //"colors"
+    "swap",
+    "disk",
+    "battery",
+    "poweradapter",
+    "locale",
+    "break",
+    "colors"
   ]
 }
